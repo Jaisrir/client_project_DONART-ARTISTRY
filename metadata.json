@@ -1,0 +1,6 @@
+{
+  "name": "Donart Artistry",
+  "description": "An immersive 3D portfolio showcase of fine art pencil sketching, comic book art, CAD drafting, and modeling services by a self-taught artist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
