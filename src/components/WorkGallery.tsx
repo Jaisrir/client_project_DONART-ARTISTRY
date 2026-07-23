@@ -241,21 +241,29 @@ export default function WorkGallery({ onNavigate }: { onNavigate?: (path: string
 
       {/* Lightbox Modal */}
       {selectedItem && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/95 overflow-y-auto backdrop-blur-md">
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/95 overflow-y-auto backdrop-blur-md"
+          style={{
+            minHeight: "100dvh",
+            paddingTop: "env(safe-area-inset-top, 1rem)",
+            paddingBottom: "env(safe-area-inset-bottom, 1rem)",
+          }}
+        >
           <div 
             onClick={() => setSelectedItem(null)} 
             className="absolute inset-0 cursor-zoom-out"
           />
-          
+
+          <button
+            onClick={() => setSelectedItem(null)}
+            aria-label="Close image viewer"
+            className="absolute right-4 z-[60] inline-flex h-12 w-12 items-center justify-center rounded-full bg-slate-950/90 border border-slate-800 text-slate-200 shadow-xl transition-all hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+            style={{ top: "env(safe-area-inset-top, 1rem)" }}
+          >
+            <X className="w-5 h-5" />
+          </button>
+
           <div className="relative bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden w-full max-w-4xl shadow-2xl z-10 my-8">
-            
-            {/* Close Button */}
-            <button
-              onClick={() => setSelectedItem(null)}
-              className="absolute top-4 right-4 z-20 p-2 rounded-full bg-slate-950/80 border border-slate-800 text-slate-400 hover:text-white transition-all"
-            >
-              <X className="w-5 h-5" />
-            </button>
 
             {/* Lightbox Grid */}
             <div className="grid grid-cols-1 md:grid-cols-12">

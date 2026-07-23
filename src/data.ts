@@ -68,7 +68,7 @@ export const SERVICES_DATA: ServiceItem[] = [
   },
   {
     id: "s6",
-    title: "Navel Writing",
+    title: "Novel Writing",
     description: "Creative narrative copy and writing services for character-driven stories, brand narratives, and conceptual world-building.",
     iconName: "BookOpen",
     features: [
