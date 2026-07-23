@@ -65,6 +65,19 @@ export const SERVICES_DATA: ServiceItem[] = [
       "Photorealistic KeyShot rendering",
       "Reverse engineering of components"
     ]
+  },
+  {
+    id: "s6",
+    title: "Navel Writing",
+    description: "Creative narrative copy and writing services for character-driven stories, brand narratives, and conceptual world-building.",
+    iconName: "BookOpen",
+    features: [
+      "Narrative concept development",
+      "Brand story and literary copy",
+      "Character biography writing",
+      "Creative script and storyboard text",
+      "Polished editorial storytelling"
+    ]
   }
 ];
 

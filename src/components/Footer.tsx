@@ -55,7 +55,7 @@ export default function Footer({ onNavigate }: FooterProps) {
               </li>
               <li className="flex items-center space-x-2 text-slate-400">
                 <Phone className="w-4 h-4 text-brand" />
-                <a href="tel:+918438418187" className="hover:text-white transition-colors">+91 84384 18187</a>
+                <a href="tel:+919042268587" className="hover:text-white transition-colors">+91 90422 68587</a>
               </li>
               <li className="pt-2 border-t border-slate-900 grid grid-cols-2 gap-2">
                 <a 
@@ -86,7 +86,7 @@ export default function Footer({ onNavigate }: FooterProps) {
                   <ExternalLink className="w-2.5 h-2.5 text-slate-500" />
                 </a>
                 <a 
-                  href="https://wa.me/918438418187" 
+                  href="https://wa.me/919042268587" 
                   target="_blank" 
                   rel="noreferrer" 
                   className="flex items-center justify-between hover:text-white text-[11px] bg-emerald-950/20 border border-emerald-500/20 px-2 py-1 rounded text-emerald-400 transition-colors"

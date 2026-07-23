@@ -497,10 +497,10 @@ export function ContactView() {
                   <h4 className="font-sans font-semibold text-sm text-white">Direct Phone Support</h4>
                   <p className="text-xs text-slate-400">Available Mon-Sat, 9:00 AM - 7:00 PM.</p>
                   <a 
-                    href="tel:+918438418187" 
+                    href="tel:+919042268587" 
                     className="inline-flex items-center text-xs font-mono text-slate-300 hover:text-white font-bold"
                   >
-                    <span>+91 84384 18187</span>
+                    <span>+91 90422 68587</span>
                     <ArrowUpRight className="w-3.5 h-3.5 ml-0.5" />
                   </a>
                 </div>
